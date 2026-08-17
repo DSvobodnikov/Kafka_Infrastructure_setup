@@ -1,0 +1,47 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!example.tfvars
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Helm
+charts/*.tgz
+**/charts/*/charts/
+
+# Secrets / credentials
+*.pem
+*.key
+*.crt
+*.p12
+.env
+.env.*
+secrets/
+!secrets/.gitkeep
+
+# Kafka / local dev data volumes
+kafka-data/
+zookeeper-data/
+*.log
+
+# Python (helper scripts/tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
